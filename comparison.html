@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сравнение технологий вёрстки</title>
+  <link rel="stylesheet" href="assets/bootstrap.min.css">
+</head>
+<body class="bg-body-tertiary">
+  <nav class="bg-white border-bottom" aria-label="Страницы практической работы">
+    <ul class="container d-flex flex-wrap gap-2 list-unstyled mb-0 py-2">
+      <li><a class="btn btn-outline-dark btn-sm" href="index.html">Магазин</a></li>
+      <li><a class="btn btn-outline-dark btn-sm" href="profile.html">Профиль</a></li>
+      <li><a class="btn btn-dark btn-sm" href="comparison.html" aria-current="page">Сравнение</a></li>
+    </ul>
+  </nav>
+  <header class="bg-dark text-white py-5">
+    <div class="container">
+      <h1 class="display-5 fw-bold mb-2">Сравнение технологий</h1>
+      <p class="lead mb-0 text-white-50">Bootstrap, Tailwind CSS и чистый CSS</p>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <section aria-labelledby="approaches-title">
+      <h2 class="h3 fw-bold mb-3" id="approaches-title">Преимущества и недостатки</h2>
+      <div class="row g-3">
+        <div class="col-12 col-lg-4">
+          <article class="card h-100 shadow-sm">
+            <div class="card-body p-4">
+              <h3 class="card-title h5 fw-bold">Bootstrap</h3>
+              <h4 class="h6 mt-3">Преимущества</h4>
+              <ul>
+                <li>Готовые компоненты и адаптивная сетка.</li>
+                <li>Единый внешний вид кнопок, форм и навигации.</li>
+              </ul>
+              <h4 class="h6">Недостатки</h4>
+              <ul class="mb-0">
+                <li>Нестандартный дизайн требует настройки или переопределения стилей.</li>
+                <li>Полная сборка включает стили неиспользуемых компонентов.</li>
+              </ul>
+              <a class="d-inline-block mt-3" href="index.html">Посмотреть магазин на Bootstrap</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-lg-4">
+          <article class="card h-100 shadow-sm">
+            <div class="card-body p-4">
+              <h3 class="card-title h5 fw-bold">Tailwind CSS</h3>
+              <h4 class="h6 mt-3">Преимущества</h4>
+              <ul>
+                <li>Гибкая настройка интерфейса с помощью utility-классов.</li>
+                <li>Сборка включает утилиты, найденные в исходных файлах.</li>
+              </ul>
+              <h4 class="h6">Недостатки</h4>
+              <ul class="mb-0">
+                <li>Длинные наборы классов могут усложнять чтение разметки.</li>
+                <li>Компоненты нужно собрать или подключить отдельно.</li>
+              </ul>
+              <a class="d-inline-block mt-3" href="profile.html">Посмотреть профиль на Tailwind CSS</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-lg-4">
+          <article class="card h-100 shadow-sm">
+            <div class="card-body p-4">
+              <h3 class="card-title h5 fw-bold">Чистый CSS</h3>
+              <h4 class="h6 mt-3">Преимущества</h4>
+              <ul>
+                <li>Полный контроль над стилями, структурой и каскадом.</li>
+                <li>Можно включить только стили, нужные конкретной странице.</li>
+              </ul>
+              <h4 class="h6">Недостатки</h4>
+              <ul class="mb-0">
+                <li>Компоненты и адаптивное поведение нужно описывать вручную.</li>
+                <li>Для большого проекта нужны соглашения по структуре стилей.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="mt-5" aria-labelledby="comparison-title">
+      <h2 class="h3 fw-bold mb-3" id="comparison-title">Ключевые характеристики</h2>
+      <div class="table-responsive rounded" tabindex="0" role="region" aria-labelledby="comparison-title">
+        <table class="table table-bordered table-striped align-middle mb-0">
+          <caption class="visually-hidden">Сравнение трёх подходов к вёрстке</caption>
+          <thead class="table-dark">
+            <tr>
+              <th scope="col">Критерий</th>
+              <th scope="col">Bootstrap</th>
+              <th scope="col">Tailwind CSS</th>
+              <th scope="col">Чистый CSS</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Скорость разработки</th>
+              <td>Высокая для стандартных интерфейсов.</td>
+              <td>Высокая после освоения utility-классов.</td>
+              <td>Зависит от числа компонентов и объёма ручной вёрстки.</td>
+            </tr>
+            <tr>
+              <th scope="row">Гибкость</th>
+              <td>Настройка через переменные темы и переопределения.</td>
+              <td>Комбинации утилит и настройка дизайн-токенов.</td>
+              <td>Полный контроль над правилами CSS.</td>
+            </tr>
+            <tr>
+              <th scope="row">Размер CSS-бандла</th>
+              <td>Полная сборка содержит весь набор стилей. Выборочный импорт уменьшает размер.</td>
+              <td>Размер зависит от числа найденных утилит и базовых стилей.</td>
+              <td>Определяется объёмом написанных стилей и способом минификации.</td>
+            </tr>
+            <tr>
+              <th scope="row">Сложность освоения</th>
+              <td>Нужно изучить сетку, компоненты и правила их использования.</td>
+              <td>Нужно освоить утилиты и адаптивные префиксы.</td>
+              <td>Нужно понимать каскад, специфичность и способы построения макета.</td>
+            </tr>
+            <tr>
+              <th scope="row">Поддержка кода</th>
+              <td>Общие компоненты поддерживают единообразие страниц.</td>
+              <td>Повторяющуюся разметку удобно выносить в компоненты.</td>
+              <td>На больших проектах важны структура и соглашения об именах.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="mt-5" aria-labelledby="recommendations-title">
+      <h2 class="h3 fw-bold mb-3" id="recommendations-title">Когда выбирать каждую технологию</h2>
+      <ul class="list-group">
+        <li class="list-group-item p-3"><span class="badge text-bg-primary me-2">Bootstrap</span> Для быстрого прототипа магазина или панели управления, где нужны готовые формы, таблицы и навигация.</li>
+        <li class="list-group-item p-3"><span class="badge text-bg-success me-2">Tailwind CSS</span> Для веб-приложения с собственным дизайном и повторяющимися компонентами.</li>
+        <li class="list-group-item p-3"><span class="badge text-bg-dark me-2">Чистый CSS</span> Для учебной страницы или небольшого сайта, где нужен полный контроль над стилями.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

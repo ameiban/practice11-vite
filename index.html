@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лакомка — интернет-магазин сладостей</title>
+  <link rel="stylesheet" href="assets/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer type="module" src="./script.js"></script>
+</head>
+<body class="bg-body-tertiary min-vh-100 d-flex flex-column">
+  <header>
+    <nav class="bg-white border-bottom" aria-label="Страницы практической работы">
+      <ul class="container d-flex flex-wrap gap-2 list-unstyled mb-0 py-2">
+        <li><a class="btn btn-dark btn-sm" href="index.html" aria-current="page">Магазин</a></li>
+        <li><a class="btn btn-outline-dark btn-sm" href="profile.html">Профиль</a></li>
+        <li><a class="btn btn-outline-dark btn-sm" href="comparison.html">Сравнение</a></li>
+      </ul>
+    </nav>
+    <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark" aria-label="Основное меню">
+      <div class="container">
+        <a class="navbar-brand d-inline-flex align-items-center gap-2 fw-bold" href="#home">
+          <span class="brand-mark" aria-hidden="true">Л</span> Лакомка
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#shop-menu" aria-controls="shop-menu"
+                aria-expanded="false" aria-label="Открыть или закрыть меню">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="shop-menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#home">Главная</a></li>
+            <li class="nav-item"><a class="nav-link" href="#catalog">Каталог</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contacts">Контакты</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main class="flex-grow-1">
+    <section class="shop-hero text-white py-5" id="home">
+      <div class="container text-center py-md-5">
+        <h1 class="display-4 fw-bold mb-3">Сладости со всего мира</h1>
+        <p class="lead mx-auto mb-4">Шоколад, вафли и мармелад для подарка или к чаю.</p>
+        <a class="btn btn-light btn-lg px-4" href="#catalog">Перейти в каталог</a>
+      </div>
+    </section>
+
+    <section class="container py-5" id="catalog" aria-labelledby="catalog-title">
+      <h2 class="h2 fw-bold mb-4" id="catalog-title">Каталог товаров</h2>
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <article class="card h-100 border-0 shadow-sm overflow-hidden">
+            <img class="product-image" src="images/chocolate.webp" alt="Шоколад с фундуком" loading="lazy" width="414" height="176">
+            <div class="card-body d-flex flex-column p-4">
+              <h3 class="card-title h5 fw-bold">Шоколад с фундуком</h3>
+              <p class="card-text text-body-secondary">Молочный шоколад с цельным фундуком, 100 г.</p>
+              <p class="mt-auto mb-0 fs-5 fw-bold">349 ₽</p>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-4">
+          <article class="card h-100 border-0 shadow-sm overflow-hidden">
+            <img class="product-image" src="images/wafer.webp" alt="Ванильные вафли" loading="lazy" width="414" height="176">
+            <div class="card-body d-flex flex-column p-4">
+              <h3 class="card-title h5 fw-bold">Ванильные вафли</h3>
+              <p class="card-text text-body-secondary">Хрустящие вафли с ванильной начинкой, 150 г.</p>
+              <p class="mt-auto mb-0 fs-5 fw-bold">269 ₽</p>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-4">
+          <article class="card h-100 border-0 shadow-sm overflow-hidden">
+            <img class="product-image" src="images/gummy.webp" alt="Ягодный мармелад" loading="lazy" width="414" height="176">
+            <div class="card-body d-flex flex-column p-4">
+              <h3 class="card-title h5 fw-bold">Ягодный мармелад</h3>
+              <p class="card-text text-body-secondary">Жевательный мармелад со вкусами малины и черники, 120 г.</p>
+              <p class="mt-auto mb-0 fs-5 fw-bold">229 ₽</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-dark text-white py-4" id="contacts">
+    <div class="container d-md-flex align-items-md-center justify-content-between gap-3">
+      <div>
+        <h2 class="h5 mb-2">Контакты</h2>
+        <a class="link-light" href="mailto:shop@example.com">shop@example.com</a>
+      </div>
+      <p class="mb-0 mt-3 mt-md-0 text-white-50">© 2026 Лакомка</p>
+    </div>
+  </footer>
+</body>
+</html>
